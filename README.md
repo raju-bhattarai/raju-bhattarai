@@ -32,9 +32,9 @@ I'm a BIT graduate with a 3-month remote DevOps internship and project experienc
 
 ## Education and Training
 
-- Bachelor in Information Technology, Purbanchal University (2018–2023)
 - CCNA 200-301 training, IT Education Nepal (in progress)
 - CompTIA Network+ (N10-008) training, IT Education Nepal (2026)
 - DevOps Engineering training, TechAxis (2025)
 - AWS Cloud Foundational training, Kantipur City College (2023)
+- Bachelor in Information Technology, Purbanchal University (2018–2023)
 
