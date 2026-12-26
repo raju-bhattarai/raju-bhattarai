@@ -17,7 +17,7 @@ I'm a BIT graduate with a 3-month remote DevOps internship and project experienc
 
 **DevOps Intern, Davine Technologies** (Remote, 2026) | [Repository](https://github.com/raju-bhattarai/DevOps_intern_Davine)
 
-- Hardened  Docker images, reducing vulnerabilities by .
+- Hardened Docker images and reduced vulnerabilities .
 - Implemented GitOps deployments with Helm and Argo CD.
 - Centralized log aggregation with the ELK Stack.
 
